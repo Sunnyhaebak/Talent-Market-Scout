@@ -1,57 +1,59 @@
 # Talent Market Brief: Backend Software Engineer — Austin, Texas
 
-**Generated:** 2026-12-13T06:33:13.727Z · **Currency:** USD · **Postings Analysed:** 9
+**Generated:** 2026-12-13T10:17:35.055Z · **Currency:** USD · **Postings Analysed:** 12
 
 ## Hiring Outlook: Competitive
-Moderate posting volume with active hiring from multiple technology firms creates a competitive talent landscape.
+Moderate employer concentration and transparent pay ranges create a competitive hiring environment for talent in Austin.
 
 ## Executive Summary
-The talent market for Backend Software Engineers in Austin, Texas shows moderate hiring demand based on 9 analyzed postings, with 100 percent of roles posted in the last 7 days. Canonical leads employer demand while Python and Go emerge as foundational technical requirements.
+This Talent Market Brief analyzes 12 Backend Software Engineer postings in Austin, Texas. With 100 percent pay disclosure across the analyzed sample, the market demonstrates robust salary transparency for hiring teams.
 
 ## Market Snapshot
 | Metric | Value |
 | --- | --- |
-| Relevant Postings Analysed | 9 |
-| Posted Within Last 7 Days | 100% |
-| Median Annual Pay (USD) | $197,488/yr |
-| Middle 50% Range (P25–P75) | $167,494/yr – $227,481/yr |
-| Pay Disclosure Share | 22% (2/9 postings) |
+| Relevant Postings Analysed | 12 |
+| Posted Within Last 7 Days | 0% |
+| Median Annual Pay (USD) | $138,590/yr |
+| Middle 50% Range (P25–P75) | $114,202/yr – $169,440/yr |
+| Pay Disclosure Share | 100% (12/12 postings) |
 
 ### Top Hiring Employers
-- **Canonical** — 3 open posting(s)
-- **6sense** — 1 open posting(s)
-- **Climavision** — 1 open posting(s)
-- **Flipturn** — 1 open posting(s)
-- **GitLab** — 1 open posting(s)
-- **Nearform** — 1 open posting(s)
+- **Base Power Company** — 4 open posting(s)
+- **Qrypt** — 2 open posting(s)
+- **Hired Recruiters** — 1 open posting(s)
+- **IrisLogic, Inc** — 1 open posting(s)
+- **Realtor.com** — 1 open posting(s)
+- **RealWork Jobs** — 1 open posting(s)
 
 ## Key Market Insights
-- **[Medium Confidence · 6 postings]** **Core Technical Skills Demand:** Python is requested in 6 postings and Go in 4 postings, making them the dominant languages for this role in the region. _(Based on 6 supporting postings out of 9 total analyzed.)_
-- **[Low Confidence · 3 postings]** **Employer Concentration:** Canonical is the most active hiring employer with 3 postings, followed by single-posting companies such as GitLab and 6sense. _(Based on 3 postings from the top employer out of 9 total analyzed.)_
-- **[Low Confidence · 2 postings]** **Compensation Transparency:** Only 2 postings disclosed pay data, representing a 22 percent pay disclosure share across the analyzed dataset. _(Based on only 2 disclosed pay points, which falls below the threshold for medium or high confidence.)_
+- **[High Confidence · 12 postings]** **Compensation Transparency:** All 12 analyzed postings successfully disclosed pay points, establishing a median annual pay of $138,590/yr and a middle 50 percent range of $114,202/yr to $169,440/yr. _(Disclosed pay points meet the threshold of >= 8 for High confidence.)_
+- **[Medium Confidence · 12 postings]** **Employer Demand Concentration:** Base Power Company leads hiring activity with 4 postings, followed by Qrypt with 2 postings, while remaining employers each account for 1 posting. _(Postings behind this insight fall within the 5 to 14 range for Medium confidence.)_
+- **[Low Confidence · 1 postings]** **Specific Technical Skills:** Individual technical skills such as C#, Go, and TypeScript appear in single postings, reflecting a fragmented skill requirement across the limited sample. _(Fewer than 5 supporting postings per specific skill yields directional-only insights.)_
 
 ## Recommendations for the Job Description
 - **Suggested Job Title:** Backend Software Engineer
-- **Recommended Salary Band:** $167,494/yr – $227,481/yr
+- **Recommended Salary Band:** $114,202/yr – $169,440/yr
 - **Top Skills to Lead With:**
-  - **Python** — present in 6 posting(s) (67%)
-  - **Go** — present in 4 posting(s) (44%)
-  - **AWS** — present in 3 posting(s) (33%)
-  - **Programming** — present in 3 posting(s) (33%)
-  - **Ubuntu** — present in 3 posting(s) (33%)
-  - **C++** — present in 2 posting(s) (22%)
+  - **C#** — present in 1 posting(s) (8%)
+  - **Go** — present in 1 posting(s) (8%)
+  - **Google Cloud** — present in 1 posting(s) (8%)
+  - **MySQL** — present in 1 posting(s) (8%)
+  - **Node.js** — present in 1 posting(s) (8%)
+  - **React** — present in 1 posting(s) (8%)
 
 ## Run Notes & Traceability
-- **Postings Analysed:** 9
-- **Broadening Retries Used:** 1 (max 2)
+- **Postings Analysed:** 12
+- **Broadening Retries Used:** 0 (max 2)
 - **Parallel Analysis Batches:** 1
-- **APIs Queried:** RemoteOK API, Remotive API, Jobicy API, Arbeitnow API, Himalayas API
+- **APIs Queried:** Adzuna API, RemoteOK API, Remotive API, Jobicy API, Arbeitnow API, Himalayas API
 - **Confidence Thresholds:** High: >= 15 supporting postings (or >= 8 disclosed pay points); Medium: 5–14 supporting postings; Low: < 5 supporting postings (directional only).
 - **Clarifying Questions & User Answers:**
-  - *Q:* What specific type of engineering role are you hiring for (e.g., Software, Mechanical, Civil)? → *A:* Backend Software Engineer (Python / Go / distributed systems)
-  - *Q:* Which city in Texas are you targeting, or are you looking for statewide remote candidates? → *A:* Austin, Texas (open to hybrid or remote within Texas)
+  - *Q:* What specific type of engineer are you looking for (e.g., Software, Backend, Data, Mechanical)? → *A:* Backend Software Engineer (Python / Go / distributed systems)
+  - *Q:* Which city or metro area in Texas should we target (e.g., Austin, Dallas, Houston)? → *A:* Austin, Texas (open to hybrid or remote within Texas)
+  - *Q:* Do you have a preferred seniority level (e.g., Junior, Mid-level, Senior)? → *A:* Mid-to-Senior level (3–7 years experience)
 - **Assumptions & Caveats:**
-  - Analysis is constrained to a sample size of 9 total postings.
-  - Salary recommendations are derived from a limited subset of 2 disclosed pay points.
-  - Recency is high with all analyzed postings appearing within the last 7 days.
-  - Search was broadened 1 time(s) because initial results were below 8 postings.
+  - Analysis is based strictly on the 12 total postings gathered via active API sources.
+  - Salary figures assume full-time annual compensation matching the reported currency of USD.
+  - Skill distribution is based on explicitly tagged keywords within the sampled job descriptions.
+  - RemoteOK API error: The operation was aborted due to timeout
+  - Arbeitnow API error: The operation was aborted due to timeout

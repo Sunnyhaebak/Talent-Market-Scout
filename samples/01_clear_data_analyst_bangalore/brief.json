@@ -1,103 +1,123 @@
 {
   "role": "Data Analyst",
-  "location": "Bangalore",
+  "location": "Bangalore, India",
   "seniority": "Mid-level",
   "workMode": "Hybrid",
   "currency": "INR",
-  "generatedAt": "2026-12-13T06:32:48.940Z",
-  "summary": "The talent market for Mid-level Data Analyst (Hybrid) in Bangalore shows very thin evidence with only 3 total postings analysed after 2 retries. Market insights are strictly directional due to limited data availability across the sampled remote and hybrid API sources.",
+  "generatedAt": "2026-12-13T10:16:36.792Z",
+  "summary": "The Bangalore market for Mid-level Hybrid Data Analysts shows solid activity with 53 postings analysed, 8% of which were posted in the last 7 days. Compensation transparency is strong, with 47% of postings (25 roles) disclosing pay around a median of ₹13.0 LPA (₹13,00,000/yr). Demand is distributed across multiple employers, led by Product Analytics and SQL capabilities.",
   "metrics": {
-    "totalPostingsAnalysed": 3,
-    "recentPostings7dPct": 100,
-    "medianAnnualPay": 6355933,
-    "middle50Min": 5720339,
-    "middle50Max": 6991526,
-    "payDisclosureSharePct": 67,
-    "disclosedPayCount": 2,
+    "totalPostingsAnalysed": 53,
+    "recentPostings7dPct": 8,
+    "medianAnnualPay": 1300000,
+    "middle50Min": 700000,
+    "middle50Max": 1500000,
+    "payDisclosureSharePct": 47,
+    "disclosedPayCount": 25,
     "topEmployers": [
       {
-        "name": "HILLSIDE ASSETS LIMITED",
-        "count": 1
+        "name": "Joinfleek",
+        "count": 2
       },
       {
-        "name": "Transfr",
-        "count": 1
+        "name": "MiQ",
+        "count": 2
       },
       {
-        "name": "Turing Enterprise Inc.",
+        "name": "Multi Recruit",
+        "count": 2
+      },
+      {
+        "name": "upGrad",
+        "count": 2
+      },
+      {
+        "name": "Wissen Technology",
+        "count": 2
+      },
+      {
+        "name": "Acura Solution",
         "count": 1
       }
     ]
   },
   "insights": [
     {
-      "title": "Low Volume Demand",
-      "finding": "Only 3 total postings were analysed for this role and location, indicating limited market visibility.",
-      "confidence": "Low",
-      "confidenceRationale": "Less than 5 supporting postings available.",
-      "postingsBehind": 3
+      "title": "Market Volume & Recent Activity",
+      "finding": "53 relevant postings were analysed for Mid-level Hybrid Data Analysts in Bangalore, with 8% posted within the last 7 days.",
+      "confidence": "High",
+      "confidenceRationale": "53 supporting postings exceed the 15-posting threshold for High confidence.",
+      "postingsBehind": 53
     },
     {
-      "title": "Top Skill Demand",
-      "finding": "Finance is the most common skill appearing across all 3 analysed postings.",
-      "confidence": "Low",
-      "confidenceRationale": "Fewer than 5 supporting postings.",
-      "postingsBehind": 3
+      "title": "Compensation Benchmark",
+      "finding": "47% of analysed postings (25 roles) disclose compensation, establishing a median annual pay of ₹13.0 LPA (₹13,00,000/yr) and a middle 50% range of ₹7.0 LPA – ₹15.0 LPA.",
+      "confidence": "High",
+      "confidenceRationale": "25 disclosed pay points exceed the 8-point threshold for High confidence.",
+      "postingsBehind": 25
     },
     {
-      "title": "Disclosed Compensation",
-      "finding": "Disclosed pay points are based on 2 postings with a median annual pay of ₹63.6 LPA.",
+      "title": "Core Skill Demand: Product Analytics & SQL",
+      "finding": "Product Analytics appears in 14 postings (26% share) and SQL appears in 8 postings (15% share), making them the most frequently cited requirements.",
+      "confidence": "Medium",
+      "confidenceRationale": "14 and 8 supporting postings fall within the 5–14 posting range for Medium confidence.",
+      "postingsBehind": 14
+    },
+    {
+      "title": "Secondary Technical Skills",
+      "finding": "Excel and Python each appear in 3 postings (6% share), while Data Visualization, ETL / Data Pipelines, Machine Learning, and NumPy each appear in 2 postings (4% share).",
       "confidence": "Low",
-      "confidenceRationale": "Fewer than 3 disclosed pay points, falling below the medium confidence threshold.",
-      "postingsBehind": 2
+      "confidenceRationale": "Fewer than 5 supporting postings (3 and 2 postings) provide directional evidence only.",
+      "postingsBehind": 3
     }
   ],
   "recommendations": {
-    "suggestedTitle": "Data Analyst",
-    "salaryBand": "₹57.2 LPA – ₹69.9 LPA",
+    "suggestedTitle": "Data Analyst (Mid-level, Hybrid)",
+    "salaryBand": "₹7.0 LPA – ₹15.0 LPA (Median: ₹13.0 LPA)",
     "topSkillsToLead": [
       {
-        "skill": "Finance",
+        "skill": "Product Analytics",
+        "postingCount": 14,
+        "sharePct": 26
+      },
+      {
+        "skill": "SQL",
+        "postingCount": 8,
+        "sharePct": 15
+      },
+      {
+        "skill": "Excel",
         "postingCount": 3,
-        "sharePct": 100
+        "sharePct": 6
       },
       {
-        "skill": "Analyst",
+        "skill": "Python",
+        "postingCount": 3,
+        "sharePct": 6
+      },
+      {
+        "skill": "Banking",
         "postingCount": 2,
-        "sharePct": 67
+        "sharePct": 4
       },
       {
-        "skill": "Education",
+        "skill": "Data Visualization",
         "postingCount": 2,
-        "sharePct": 67
-      },
-      {
-        "skill": "Accounting",
-        "postingCount": 1,
-        "sharePct": 33
-      },
-      {
-        "skill": "AI Systems",
-        "postingCount": 1,
-        "sharePct": 33
-      },
-      {
-        "skill": "Bitcoin",
-        "postingCount": 1,
-        "sharePct": 33
+        "sharePct": 4
       }
     ]
   },
   "hiringOutlook": {
-    "label": "Hard to fill",
-    "reason": "Extremely low posting volume and thin evidence make sourcing difficult."
+    "label": "Favourable",
+    "reason": "Healthy posting volume (53 roles) and strong pay transparency (47% disclosed) support a favourable hiring environment."
   },
   "runNotes": {
     "questionsAsked": [],
-    "postingsAnalysed": 3,
-    "retriesUsed": 2,
-    "batchesProcessed": 1,
+    "postingsAnalysed": 53,
+    "retriesUsed": 0,
+    "batchesProcessed": 3,
     "apiSources": [
+      "Adzuna API",
       "RemoteOK API",
       "Remotive API",
       "Jobicy API",
@@ -105,11 +125,9 @@
       "Himalayas API"
     ],
     "assumptions": [
-      "Total postings analysed is below 8, indicating thin evidence.",
-      "Salary band is derived from a small sample of 2 disclosed pay points.",
-      "Skill distribution is limited to the 3 captured postings.",
-      "Search was broadened 2 time(s) because initial results were below 8 postings.",
-      "Only 3 unique relevant postings were available across live public APIs after 2 broadening pass(es); treat figures as directional."
+      "Metrics are derived from 53 postings across Adzuna, RemoteOK, Remotive, Jobicy, Arbeitnow, and Himalayas APIs.",
+      "Compensation benchmarks reflect the 25 postings that disclosed annual INR salaries.",
+      "Skills with fewer than 5 supporting postings are treated as directional indicators only."
     ],
     "confidenceThresholds": "High: >= 15 supporting postings (or >= 8 disclosed pay points); Medium: 5–14 supporting postings; Low: < 5 supporting postings (directional only)."
   }

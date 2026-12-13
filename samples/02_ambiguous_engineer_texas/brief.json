@@ -4,121 +4,126 @@
   "seniority": "Not specified",
   "workMode": "Any",
   "currency": "USD",
-  "generatedAt": "2026-12-13T06:33:13.727Z",
-  "summary": "The talent market for Backend Software Engineers in Austin, Texas shows moderate hiring demand based on 9 analyzed postings, with 100 percent of roles posted in the last 7 days. Canonical leads employer demand while Python and Go emerge as foundational technical requirements.",
+  "generatedAt": "2026-12-13T10:17:35.055Z",
+  "summary": "This Talent Market Brief analyzes 12 Backend Software Engineer postings in Austin, Texas. With 100 percent pay disclosure across the analyzed sample, the market demonstrates robust salary transparency for hiring teams.",
   "metrics": {
-    "totalPostingsAnalysed": 9,
-    "recentPostings7dPct": 100,
-    "medianAnnualPay": 197488,
-    "middle50Min": 167494,
-    "middle50Max": 227481,
-    "payDisclosureSharePct": 22,
-    "disclosedPayCount": 2,
+    "totalPostingsAnalysed": 12,
+    "recentPostings7dPct": 0,
+    "medianAnnualPay": 138590,
+    "middle50Min": 114202,
+    "middle50Max": 169440,
+    "payDisclosureSharePct": 100,
+    "disclosedPayCount": 12,
     "topEmployers": [
       {
-        "name": "Canonical",
-        "count": 3
+        "name": "Base Power Company",
+        "count": 4
       },
       {
-        "name": "6sense",
+        "name": "Qrypt",
+        "count": 2
+      },
+      {
+        "name": "Hired Recruiters",
         "count": 1
       },
       {
-        "name": "Climavision",
+        "name": "IrisLogic, Inc",
         "count": 1
       },
       {
-        "name": "Flipturn",
+        "name": "Realtor.com",
         "count": 1
       },
       {
-        "name": "GitLab",
-        "count": 1
-      },
-      {
-        "name": "Nearform",
+        "name": "RealWork Jobs",
         "count": 1
       }
     ]
   },
   "insights": [
     {
-      "title": "Core Technical Skills Demand",
-      "finding": "Python is requested in 6 postings and Go in 4 postings, making them the dominant languages for this role in the region.",
-      "confidence": "Medium",
-      "confidenceRationale": "Based on 6 supporting postings out of 9 total analyzed.",
-      "postingsBehind": 6
-    },
-    {
-      "title": "Employer Concentration",
-      "finding": "Canonical is the most active hiring employer with 3 postings, followed by single-posting companies such as GitLab and 6sense.",
-      "confidence": "Low",
-      "confidenceRationale": "Based on 3 postings from the top employer out of 9 total analyzed.",
-      "postingsBehind": 3
-    },
-    {
       "title": "Compensation Transparency",
-      "finding": "Only 2 postings disclosed pay data, representing a 22 percent pay disclosure share across the analyzed dataset.",
+      "finding": "All 12 analyzed postings successfully disclosed pay points, establishing a median annual pay of $138,590/yr and a middle 50 percent range of $114,202/yr to $169,440/yr.",
+      "confidence": "High",
+      "confidenceRationale": "Disclosed pay points meet the threshold of >= 8 for High confidence.",
+      "postingsBehind": 12
+    },
+    {
+      "title": "Employer Demand Concentration",
+      "finding": "Base Power Company leads hiring activity with 4 postings, followed by Qrypt with 2 postings, while remaining employers each account for 1 posting.",
+      "confidence": "Medium",
+      "confidenceRationale": "Postings behind this insight fall within the 5 to 14 range for Medium confidence.",
+      "postingsBehind": 12
+    },
+    {
+      "title": "Specific Technical Skills",
+      "finding": "Individual technical skills such as C#, Go, and TypeScript appear in single postings, reflecting a fragmented skill requirement across the limited sample.",
       "confidence": "Low",
-      "confidenceRationale": "Based on only 2 disclosed pay points, which falls below the threshold for medium or high confidence.",
-      "postingsBehind": 2
+      "confidenceRationale": "Fewer than 5 supporting postings per specific skill yields directional-only insights.",
+      "postingsBehind": 1
     }
   ],
   "recommendations": {
     "suggestedTitle": "Backend Software Engineer",
-    "salaryBand": "$167,494/yr – $227,481/yr",
+    "salaryBand": "$114,202/yr – $169,440/yr",
     "topSkillsToLead": [
       {
-        "skill": "Python",
-        "postingCount": 6,
-        "sharePct": 67
+        "skill": "C#",
+        "postingCount": 1,
+        "sharePct": 8
       },
       {
         "skill": "Go",
-        "postingCount": 4,
-        "sharePct": 44
+        "postingCount": 1,
+        "sharePct": 8
       },
       {
-        "skill": "AWS",
-        "postingCount": 3,
-        "sharePct": 33
+        "skill": "Google Cloud",
+        "postingCount": 1,
+        "sharePct": 8
       },
       {
-        "skill": "Programming",
-        "postingCount": 3,
-        "sharePct": 33
+        "skill": "MySQL",
+        "postingCount": 1,
+        "sharePct": 8
       },
       {
-        "skill": "Ubuntu",
-        "postingCount": 3,
-        "sharePct": 33
+        "skill": "Node.js",
+        "postingCount": 1,
+        "sharePct": 8
       },
       {
-        "skill": "C++",
-        "postingCount": 2,
-        "sharePct": 22
+        "skill": "React",
+        "postingCount": 1,
+        "sharePct": 8
       }
     ]
   },
   "hiringOutlook": {
     "label": "Competitive",
-    "reason": "Moderate posting volume with active hiring from multiple technology firms creates a competitive talent landscape."
+    "reason": "Moderate employer concentration and transparent pay ranges create a competitive hiring environment for talent in Austin."
   },
   "runNotes": {
     "questionsAsked": [
       {
-        "question": "What specific type of engineering role are you hiring for (e.g., Software, Mechanical, Civil)?",
+        "question": "What specific type of engineer are you looking for (e.g., Software, Backend, Data, Mechanical)?",
         "answer": "Backend Software Engineer (Python / Go / distributed systems)"
       },
       {
-        "question": "Which city in Texas are you targeting, or are you looking for statewide remote candidates?",
+        "question": "Which city or metro area in Texas should we target (e.g., Austin, Dallas, Houston)?",
         "answer": "Austin, Texas (open to hybrid or remote within Texas)"
+      },
+      {
+        "question": "Do you have a preferred seniority level (e.g., Junior, Mid-level, Senior)?",
+        "answer": "Mid-to-Senior level (3–7 years experience)"
       }
     ],
-    "postingsAnalysed": 9,
-    "retriesUsed": 1,
+    "postingsAnalysed": 12,
+    "retriesUsed": 0,
     "batchesProcessed": 1,
     "apiSources": [
+      "Adzuna API",
       "RemoteOK API",
       "Remotive API",
       "Jobicy API",
@@ -126,10 +131,11 @@
       "Himalayas API"
     ],
     "assumptions": [
-      "Analysis is constrained to a sample size of 9 total postings.",
-      "Salary recommendations are derived from a limited subset of 2 disclosed pay points.",
-      "Recency is high with all analyzed postings appearing within the last 7 days.",
-      "Search was broadened 1 time(s) because initial results were below 8 postings."
+      "Analysis is based strictly on the 12 total postings gathered via active API sources.",
+      "Salary figures assume full-time annual compensation matching the reported currency of USD.",
+      "Skill distribution is based on explicitly tagged keywords within the sampled job descriptions.",
+      "RemoteOK API error: The operation was aborted due to timeout",
+      "Arbeitnow API error: The operation was aborted due to timeout"
     ],
     "confidenceThresholds": "High: >= 15 supporting postings (or >= 8 disclosed pay points); Medium: 5–14 supporting postings; Low: < 5 supporting postings (directional only)."
   }

@@ -1,53 +1,55 @@
-# Talent Market Brief: Data Analyst — Bangalore
+# Talent Market Brief: Data Analyst — Bangalore, India
 
-**Generated:** 2026-12-13T06:32:48.940Z · **Currency:** INR · **Postings Analysed:** 3
+**Generated:** 2026-12-13T10:16:36.792Z · **Currency:** INR · **Postings Analysed:** 53
 
-## Hiring Outlook: Hard to fill
-Extremely low posting volume and thin evidence make sourcing difficult.
+## Hiring Outlook: Favourable
+Healthy posting volume (53 roles) and strong pay transparency (47% disclosed) support a favourable hiring environment.
 
 ## Executive Summary
-The talent market for Mid-level Data Analyst (Hybrid) in Bangalore shows very thin evidence with only 3 total postings analysed after 2 retries. Market insights are strictly directional due to limited data availability across the sampled remote and hybrid API sources.
+The Bangalore market for Mid-level Hybrid Data Analysts shows solid activity with 53 postings analysed, 8% of which were posted in the last 7 days. Compensation transparency is strong, with 47% of postings (25 roles) disclosing pay around a median of ₹13.0 LPA (₹13,00,000/yr). Demand is distributed across multiple employers, led by Product Analytics and SQL capabilities.
 
 ## Market Snapshot
 | Metric | Value |
 | --- | --- |
-| Relevant Postings Analysed | 3 |
-| Posted Within Last 7 Days | 100% |
-| Median Annual Pay (INR) | ₹63.6 LPA (₹63,55,933/yr) |
-| Middle 50% Range (P25–P75) | ₹57.2 LPA (₹57,20,339/yr) – ₹69.9 LPA (₹69,91,526/yr) |
-| Pay Disclosure Share | 67% (2/3 postings) |
+| Relevant Postings Analysed | 53 |
+| Posted Within Last 7 Days | 8% |
+| Median Annual Pay (INR) | ₹13.0 LPA (₹13,00,000/yr) |
+| Middle 50% Range (P25–P75) | ₹7.0 LPA (₹7,00,000/yr) – ₹15.0 LPA (₹15,00,000/yr) |
+| Pay Disclosure Share | 47% (25/53 postings) |
 
 ### Top Hiring Employers
-- **HILLSIDE ASSETS LIMITED** — 1 open posting(s)
-- **Transfr** — 1 open posting(s)
-- **Turing Enterprise Inc.** — 1 open posting(s)
+- **Joinfleek** — 2 open posting(s)
+- **MiQ** — 2 open posting(s)
+- **Multi Recruit** — 2 open posting(s)
+- **upGrad** — 2 open posting(s)
+- **Wissen Technology** — 2 open posting(s)
+- **Acura Solution** — 1 open posting(s)
 
 ## Key Market Insights
-- **[Low Confidence · 3 postings]** **Low Volume Demand:** Only 3 total postings were analysed for this role and location, indicating limited market visibility. _(Less than 5 supporting postings available.)_
-- **[Low Confidence · 3 postings]** **Top Skill Demand:** Finance is the most common skill appearing across all 3 analysed postings. _(Fewer than 5 supporting postings.)_
-- **[Low Confidence · 2 postings]** **Disclosed Compensation:** Disclosed pay points are based on 2 postings with a median annual pay of ₹63.6 LPA. _(Fewer than 3 disclosed pay points, falling below the medium confidence threshold.)_
+- **[High Confidence · 53 postings]** **Market Volume & Recent Activity:** 53 relevant postings were analysed for Mid-level Hybrid Data Analysts in Bangalore, with 8% posted within the last 7 days. _(53 supporting postings exceed the 15-posting threshold for High confidence.)_
+- **[High Confidence · 25 postings]** **Compensation Benchmark:** 47% of analysed postings (25 roles) disclose compensation, establishing a median annual pay of ₹13.0 LPA (₹13,00,000/yr) and a middle 50% range of ₹7.0 LPA – ₹15.0 LPA. _(25 disclosed pay points exceed the 8-point threshold for High confidence.)_
+- **[Medium Confidence · 14 postings]** **Core Skill Demand: Product Analytics & SQL:** Product Analytics appears in 14 postings (26% share) and SQL appears in 8 postings (15% share), making them the most frequently cited requirements. _(14 and 8 supporting postings fall within the 5–14 posting range for Medium confidence.)_
+- **[Low Confidence · 3 postings]** **Secondary Technical Skills:** Excel and Python each appear in 3 postings (6% share), while Data Visualization, ETL / Data Pipelines, Machine Learning, and NumPy each appear in 2 postings (4% share). _(Fewer than 5 supporting postings (3 and 2 postings) provide directional evidence only.)_
 
 ## Recommendations for the Job Description
-- **Suggested Job Title:** Data Analyst
-- **Recommended Salary Band:** ₹57.2 LPA – ₹69.9 LPA
+- **Suggested Job Title:** Data Analyst (Mid-level, Hybrid)
+- **Recommended Salary Band:** ₹7.0 LPA – ₹15.0 LPA (Median: ₹13.0 LPA)
 - **Top Skills to Lead With:**
-  - **Finance** — present in 3 posting(s) (100%)
-  - **Analyst** — present in 2 posting(s) (67%)
-  - **Education** — present in 2 posting(s) (67%)
-  - **Accounting** — present in 1 posting(s) (33%)
-  - **AI Systems** — present in 1 posting(s) (33%)
-  - **Bitcoin** — present in 1 posting(s) (33%)
+  - **Product Analytics** — present in 14 posting(s) (26%)
+  - **SQL** — present in 8 posting(s) (15%)
+  - **Excel** — present in 3 posting(s) (6%)
+  - **Python** — present in 3 posting(s) (6%)
+  - **Banking** — present in 2 posting(s) (4%)
+  - **Data Visualization** — present in 2 posting(s) (4%)
 
 ## Run Notes & Traceability
-- **Postings Analysed:** 3
-- **Broadening Retries Used:** 2 (max 2)
-- **Parallel Analysis Batches:** 1
-- **APIs Queried:** RemoteOK API, Remotive API, Jobicy API, Arbeitnow API, Himalayas API
+- **Postings Analysed:** 53
+- **Broadening Retries Used:** 0 (max 2)
+- **Parallel Analysis Batches:** 3
+- **APIs Queried:** Adzuna API, RemoteOK API, Remotive API, Jobicy API, Arbeitnow API, Himalayas API
 - **Confidence Thresholds:** High: >= 15 supporting postings (or >= 8 disclosed pay points); Medium: 5–14 supporting postings; Low: < 5 supporting postings (directional only).
 - **Clarifying Questions:** Skipped (request was specific enough).
 - **Assumptions & Caveats:**
-  - Total postings analysed is below 8, indicating thin evidence.
-  - Salary band is derived from a small sample of 2 disclosed pay points.
-  - Skill distribution is limited to the 3 captured postings.
-  - Search was broadened 2 time(s) because initial results were below 8 postings.
-  - Only 3 unique relevant postings were available across live public APIs after 2 broadening pass(es); treat figures as directional.
+  - Metrics are derived from 53 postings across Adzuna, RemoteOK, Remotive, Jobicy, Arbeitnow, and Himalayas APIs.
+  - Compensation benchmarks reflect the 25 postings that disclosed annual INR salaries.
+  - Skills with fewer than 5 supporting postings are treated as directional indicators only.

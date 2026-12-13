@@ -1,0 +1,85 @@
+{
+  "input": {
+    "role": "Engineer",
+    "location": "Texas",
+    "seniority": "",
+    "workMode": "Any",
+    "currency": "USD",
+    "userId": "sample-runner",
+    "requirePlanApproval": false
+  },
+  "clarificationTriggered": true,
+  "interruptPayload": {
+    "type": "clarification",
+    "role": "Engineer",
+    "location": "Texas",
+    "reasons": [
+      "The role 'Engineer' is too broad without specifying a technical domain (e.g., Software, Civil, Mechanical).",
+      "The location 'Texas' is too large and statewide; specific cities or a remote preference within Texas are needed."
+    ],
+    "questions": [
+      "What specific type of engineering role are you hiring for (e.g., Software, Mechanical, Civil)?",
+      "Which city in Texas are you targeting, or are you looking for statewide remote candidates?"
+    ]
+  },
+  "questionsAsked": [
+    "What specific type of engineering role are you hiring for (e.g., Software, Mechanical, Civil)?",
+    "Which city in Texas are you targeting, or are you looking for statewide remote candidates?"
+  ],
+  "answersProvided": {
+    "What specific type of engineering role are you hiring for (e.g., Software, Mechanical, Civil)?": "Backend Software Engineer (Python / Go / distributed systems)",
+    "Which city in Texas are you targeting, or are you looking for statewide remote candidates?": "Austin, Texas (open to hybrid or remote within Texas)"
+  },
+  "retriesUsed": 1,
+  "postingsAnalysed": 9,
+  "trace": [
+    {
+      "timestamp": "2026-12-13T06:32:48.971Z",
+      "node": "intake_request",
+      "status": "completed",
+      "summary": "Accepted \"Engineer\" in \"Texas\" (currency: USD)."
+    },
+    {
+      "timestamp": "2026-12-13T06:32:52.869Z",
+      "node": "assess_clarity",
+      "status": "paused",
+      "summary": "Request needs clarification (2 question(s))."
+    },
+    {
+      "timestamp": "2026-12-13T06:32:56.208Z",
+      "node": "clarify_with_user",
+      "status": "completed",
+      "summary": "Resumed with user answers → \"Backend Software Engineer\" in \"Austin, Texas\"."
+    },
+    {
+      "timestamp": "2026-12-13T06:32:59.659Z",
+      "node": "plan_search",
+      "status": "completed",
+      "summary": "Drafted search plan: [Backend Software Engineer, Python Developer, Go Engineer] in Austin, Texas."
+    },
+    {
+      "timestamp": "2026-12-13T06:33:02.108Z",
+      "node": "fetch_postings",
+      "status": "completed",
+      "summary": "Attempt 1: executed 1 tool call(s), fetched 1 raw → 1 unique postings."
+    },
+    {
+      "timestamp": "2026-12-13T06:33:02.114Z",
+      "node": "broaden_search",
+      "status": "retrying",
+      "summary": "Only 1 unique postings found (< 8). Retry 1/2 with broadened titles (Software Engineer, Distributed Systems Engineer, Software Developer)."
+    },
+    {
+      "timestamp": "2026-12-13T06:33:04.018Z",
+      "node": "fetch_postings",
+      "status": "completed",
+      "summary": "Attempt 2: executed 1 tool call(s), fetched 9 raw → 9 unique postings."
+    },
+    {
+      "timestamp": "2026-12-13T06:33:13.727Z",
+      "node": "merge_and_write_brief",
+      "status": "completed",
+      "summary": "Generated structured brief (Competitive) backed by 9 postings."
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "role": "Backend Software Engineer",
+  "location": "Austin, Texas",
+  "seniority": "Not specified",
+  "workMode": "Any",
+  "currency": "USD",
+  "generatedAt": "2026-12-13T06:33:13.727Z",
+  "summary": "The talent market for Backend Software Engineers in Austin, Texas shows moderate hiring demand based on 9 analyzed postings, with 100 percent of roles posted in the last 7 days. Canonical leads employer demand while Python and Go emerge as foundational technical requirements.",
+  "metrics": {
+    "totalPostingsAnalysed": 9,
+    "recentPostings7dPct": 100,
+    "medianAnnualPay": 197488,
+    "middle50Min": 167494,
+    "middle50Max": 227481,
+    "payDisclosureSharePct": 22,
+    "disclosedPayCount": 2,
+    "topEmployers": [
+      {
+        "name": "Canonical",
+        "count": 3
+      },
+      {
+        "name": "6sense",
+        "count": 1
+      },
+      {
+        "name": "Climavision",
+        "count": 1
+      },
+      {
+        "name": "Flipturn",
+        "count": 1
+      },
+      {
+        "name": "GitLab",
+        "count": 1
+      },
+      {
+        "name": "Nearform",
+        "count": 1
+      }
+    ]
+  },
+  "insights": [
+    {
+      "title": "Core Technical Skills Demand",
+      "finding": "Python is requested in 6 postings and Go in 4 postings, making them the dominant languages for this role in the region.",
+      "confidence": "Medium",
+      "confidenceRationale": "Based on 6 supporting postings out of 9 total analyzed.",
+      "postingsBehind": 6
+    },
+    {
+      "title": "Employer Concentration",
+      "finding": "Canonical is the most active hiring employer with 3 postings, followed by single-posting companies such as GitLab and 6sense.",
+      "confidence": "Low",
+      "confidenceRationale": "Based on 3 postings from the top employer out of 9 total analyzed.",
+      "postingsBehind": 3
+    },
+    {
+      "title": "Compensation Transparency",
+      "finding": "Only 2 postings disclosed pay data, representing a 22 percent pay disclosure share across the analyzed dataset.",
+      "confidence": "Low",
+      "confidenceRationale": "Based on only 2 disclosed pay points, which falls below the threshold for medium or high confidence.",
+      "postingsBehind": 2
+    }
+  ],
+  "recommendations": {
+    "suggestedTitle": "Backend Software Engineer",
+    "salaryBand": "$167,494/yr – $227,481/yr",
+    "topSkillsToLead": [
+      {
+        "skill": "Python",
+        "postingCount": 6,
+        "sharePct": 67
+      },
+      {
+        "skill": "Go",
+        "postingCount": 4,
+        "sharePct": 44
+      },
+      {
+        "skill": "AWS",
+        "postingCount": 3,
+        "sharePct": 33
+      },
+      {
+        "skill": "Programming",
+        "postingCount": 3,
+        "sharePct": 33
+      },
+      {
+        "skill": "Ubuntu",
+        "postingCount": 3,
+        "sharePct": 33
+      },
+      {
+        "skill": "C++",
+        "postingCount": 2,
+        "sharePct": 22
+      }
+    ]
+  },
+  "hiringOutlook": {
+    "label": "Competitive",
+    "reason": "Moderate posting volume with active hiring from multiple technology firms creates a competitive talent landscape."
+  },
+  "runNotes": {
+    "questionsAsked": [
+      {
+        "question": "What specific type of engineering role are you hiring for (e.g., Software, Mechanical, Civil)?",
+        "answer": "Backend Software Engineer (Python / Go / distributed systems)"
+      },
+      {
+        "question": "Which city in Texas are you targeting, or are you looking for statewide remote candidates?",
+        "answer": "Austin, Texas (open to hybrid or remote within Texas)"
+      }
+    ],
+    "postingsAnalysed": 9,
+    "retriesUsed": 1,
+    "batchesProcessed": 1,
+    "apiSources": [
+      "RemoteOK API",
+      "Remotive API",
+      "Jobicy API",
+      "Arbeitnow API",
+      "Himalayas API"
+    ],
+    "assumptions": [
+      "Analysis is constrained to a sample size of 9 total postings.",
+      "Salary recommendations are derived from a limited subset of 2 disclosed pay points.",
+      "Recency is high with all analyzed postings appearing within the last 7 days.",
+      "Search was broadened 1 time(s) because initial results were below 8 postings."
+    ],
+    "confidenceThresholds": "High: >= 15 supporting postings (or >= 8 disclosed pay points); Medium: 5–14 supporting postings; Low: < 5 supporting postings (directional only)."
+  }
+}

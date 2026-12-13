@@ -1,0 +1,6 @@
+{
+  "name": "Talent Market Scout",
+  "description": "Human-in-the-loop LangGraph agent that turns a hiring request into an evidence-backed talent market brief.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

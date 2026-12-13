@@ -1,0 +1,72 @@
+{
+  "input": {
+    "role": "Data Analyst",
+    "location": "Bangalore",
+    "seniority": "Mid-level",
+    "workMode": "Hybrid",
+    "currency": "INR",
+    "userId": "sample-runner",
+    "requirePlanApproval": false
+  },
+  "clarificationTriggered": false,
+  "questionsAsked": [],
+  "answersProvided": {},
+  "retriesUsed": 2,
+  "postingsAnalysed": 3,
+  "trace": [
+    {
+      "timestamp": "2026-12-13T06:32:23.532Z",
+      "node": "intake_request",
+      "status": "completed",
+      "summary": "Accepted \"Data Analyst\" in \"Bangalore\" (currency: INR)."
+    },
+    {
+      "timestamp": "2026-12-13T06:32:27.016Z",
+      "node": "assess_clarity",
+      "status": "completed",
+      "summary": "Request is clear (Data Analyst in Bangalore). Skipping clarifying pause."
+    },
+    {
+      "timestamp": "2026-12-13T06:32:30.587Z",
+      "node": "plan_search",
+      "status": "completed",
+      "summary": "Drafted search plan: [Data Analyst, Business Data Analyst, Analytics Specialist] in Bangalore."
+    },
+    {
+      "timestamp": "2026-12-13T06:32:34.318Z",
+      "node": "fetch_postings",
+      "status": "completed",
+      "summary": "Attempt 1: executed 1 tool call(s), fetched 1 raw → 1 unique postings."
+    },
+    {
+      "timestamp": "2026-12-13T06:32:34.323Z",
+      "node": "broaden_search",
+      "status": "retrying",
+      "summary": "Only 1 unique postings found (< 8). Retry 1/2 with broadened titles (Data Specialist, BI Analyst, Insights Analyst)."
+    },
+    {
+      "timestamp": "2026-12-13T06:32:36.060Z",
+      "node": "fetch_postings",
+      "status": "completed",
+      "summary": "Attempt 2: executed 1 tool call(s), fetched 2 raw → 3 unique postings."
+    },
+    {
+      "timestamp": "2026-12-13T06:32:36.063Z",
+      "node": "broaden_search",
+      "status": "retrying",
+      "summary": "Only 3 unique postings found (< 8). Retry 2/2 with expanded geography (Karnataka)."
+    },
+    {
+      "timestamp": "2026-12-13T06:32:38.175Z",
+      "node": "fetch_postings",
+      "status": "completed",
+      "summary": "Attempt 3: executed 1 tool call(s), fetched 0 raw → 3 unique postings."
+    },
+    {
+      "timestamp": "2026-12-13T06:32:48.941Z",
+      "node": "merge_and_write_brief",
+      "status": "completed",
+      "summary": "Generated structured brief (Hard to fill) backed by 3 postings."
+    }
+  ]
+}

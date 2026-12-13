@@ -102,7 +102,7 @@ function readCommittedSamples() {
 }
 
 /**
- * Shared Express API app used by both the persistent Node/Render server (server.ts)
+ * Shared Express API app used by both the persistent Node server (server.ts)
  * and the Vercel Serverless handler (api/index.ts).
  */
 export function createApiApp() {

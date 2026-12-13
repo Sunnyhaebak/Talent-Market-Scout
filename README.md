@@ -59,20 +59,17 @@ npx --yes tsx scripts/generate-samples.ts
 
 ---
 
-## Deployment (Vercel & Render)
-This repository supports both **persistent Node servers (Render)** and **serverless functions (Vercel)** out of the box:
-- **Render (`render.yaml`)**: Import the repo as a Render Blueprint or Web Service (`npm install --include=dev && npm run build`, start with `npm start`, `NODE_ENV=production`). Uses in-process `MemorySaver` and `InMemoryStore`.
-- **Vercel (`vercel.json` + `api/index.ts`)**: Import the repo on Vercel (`buildCommand: npm run build`, `outputDirectory: dist`). Paused `interrupt()` threads automatically export/rehydrate their `MemorySaver` checkpoint across stateless `/api/scout/start` -> `/api/scout/resume` invocations.
+## Deployment (Vercel)
+Import the repository on Vercel. The `vercel.json` and `api/index.ts` configure the Vite build and serverless API. Paused `interrupt()` threads export and restore their `MemorySaver` checkpoint across stateless `/api/scout/start` -> `/api/scout/resume` invocations.
 
-Set `GEMINI_API_KEY` (required) and `ADZUNA_APP_ID` / `ADZUNA_APP_KEY` (optional) in your host's Environment Variables.
+Set `GEMINI_API_KEY` (required) and `ADZUNA_APP_ID` / `ADZUNA_APP_KEY` (optional) in Vercel's Environment Variables.
 
 ---
 
 ## Repository Structure
-- `server.ts` — Persistent Express + Vite/static entry point (local dev & Render)
+- `server.ts` — Persistent Express + Vite/static entry point (local development)
 - `server/app.ts` — Shared Express API routes (`/api/scout/start`, `/api/scout/resume`, `/api/samples`, `/api/preferences`, `/api/graph-spec`)
 - `api/index.ts` & `vercel.json` — Vercel serverless entry point and rewrite/function configuration
-- `render.yaml` — Render Web Service Blueprint
 - `server/agent/state.ts` — Typed `ScoutStateAnnotation` schema
 - `server/agent/schemas.ts` — Zod contracts (`MarketBriefSchema`, `SearchPlanSchema`, `ClarityDecisionSchema`, etc.)
 - `server/agent/analytics.ts` — Deterministic deduplication, salary period/FX normalization, P25/Median/P75 stats, canonical skill merging, confidence thresholds, and Markdown export
